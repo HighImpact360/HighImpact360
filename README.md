@@ -36,6 +36,8 @@ My qualitative hermeneutic phenomenological study explored the lived experiences
 
 [Watch the demo and explore the findings](https://www.naketajones.com/research) · [Read the dissertation on OhioLINK](https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1563544089492724)
 
+**[Read / Download the full dissertation PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=bgsu1563544089492724&disposition=inline)** — 177 pages. Opens the official PDF; use the PDF viewer’s download control to save it.
+
 ## Connect
 
 - [Portfolio](https://naketajones.com)
